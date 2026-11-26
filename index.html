@@ -4,21 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SoftZone19 – Mobile Flashing & Repair Services</title>
-  <meta name="description" content="SoftZone19 offers professional mobile flashing, custom ROM, dead boot repair, IMEI repair, remote service, and CPID service." />
+  <meta name="description" content="SoftZone19 offers professional mobile flashing, custom ROM, dead boot repair, IMEI repair, remote service, and CPID service in Pakistan." />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-<!-- ========== NAVBAR ========== -->
+<!-- ===== TOPBAR ===== -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span><i class="fas fa-phone-alt"></i> +92 335 6909090</span>
+    <span><i class="fas fa-envelope"></i> info@softzone19.com</span>
+    <span><i class="fas fa-clock"></i> Mon–Sat: 9AM – 10PM | Remote: 24/7</span>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
 <nav class="navbar" id="navbar">
-  <div class="container nav-container">
+  <div class="container nav-inner">
     <a href="#home" class="logo">
-      <span class="logo-icon"><i class="fas fa-mobile-alt"></i></span>
-      <span>Soft<span class="accent">Zone19</span></span>
+      <div class="logo-box"><i class="fas fa-mobile-alt"></i></div>
+      <span>Soft<strong>Zone19</strong></span>
     </a>
-    <ul class="nav-links" id="navLinks">
+    <ul class="nav-menu" id="navMenu">
       <li><a href="#home" class="nav-link active">Home</a></li>
       <li><a href="#services" class="nav-link">Services</a></li>
       <li><a href="#pricing" class="nav-link">Pricing</a></li>
@@ -26,442 +35,369 @@
       <li><a href="#blog" class="nav-link">Blog</a></li>
       <li><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
-    <a href="https://wa.me/923356909090" target="_blank" class="btn btn-primary nav-wa">
+    <a href="https://wa.me/923356909090?text=Hello%20SoftZone19!" target="_blank" class="btn-wa-nav">
       <i class="fab fa-whatsapp"></i> WhatsApp
     </a>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="ham" id="ham"><i class="fas fa-bars"></i></button>
   </div>
 </nav>
 
-<!-- ========== HERO ========== -->
+<!-- ===== HERO ===== -->
 <section class="hero" id="home">
-  <div class="hero-bg"></div>
-  <div class="container hero-content">
-    <div class="hero-text">
-      <div class="hero-badge"><i class="fas fa-bolt"></i> Pakistan's Trusted Mobile Lab</div>
-      <h1>Professional Mobile<br /><span class="accent">Flashing & Repair</span></h1>
-      <p>Expert solutions for mobile flashing, custom ROM installation, dead boot recovery, IMEI repair, remote services & CPID unlocking — fast, reliable, affordable.</p>
-      <div class="hero-actions">
-        <a href="https://wa.me/923356909090?text=Hello%20SoftZone19,%20I%20need%20mobile%20repair%20help" target="_blank" class="btn btn-primary btn-lg">
+  <div class="container hero-wrap">
+    <div class="hero-left">
+      <span class="badge-pill"><i class="fas fa-certificate"></i> Pakistan's #1 Mobile Repair Lab</span>
+      <h1>Mobile <span>Flashing</span> &amp; Repair<br/>Services</h1>
+      <p>Fast, reliable and affordable mobile software solutions. Flashing, Custom ROM, Dead Boot, IMEI Repair, Remote Service &amp; CPID — all under one roof.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/923356909090?text=Hello%20SoftZone19,%20I%20need%20help" target="_blank" class="btn-primary-lg">
           <i class="fab fa-whatsapp"></i> Chat on WhatsApp
         </a>
-        <a href="#services" class="btn btn-outline btn-lg">
-          <i class="fas fa-cogs"></i> Our Services
+        <a href="#services" class="btn-ghost-lg">
+          <i class="fas fa-th-large"></i> View Services
         </a>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">5000+</span><span class="stat-label">Devices Fixed</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Satisfaction</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Remote Support</span></div>
+      <div class="trust-row">
+        <div class="trust-item"><i class="fas fa-check-circle"></i><span>5000+ Devices Fixed</span></div>
+        <div class="trust-item"><i class="fas fa-check-circle"></i><span>7+ Years Experience</span></div>
+        <div class="trust-item"><i class="fas fa-check-circle"></i><span>24/7 Remote Support</span></div>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="phone-mockup">
-        <div class="phone-screen">
-          <div class="phone-status-bar"><span>9:41</span><span><i class="fas fa-wifi"></i> <i class="fas fa-battery-three-quarters"></i></span></div>
-          <div class="phone-content">
-            <div class="flash-animation">
-              <i class="fas fa-mobile-alt phone-icon"></i>
-              <div class="flash-rings">
-                <div class="ring ring1"></div>
-                <div class="ring ring2"></div>
-                <div class="ring ring3"></div>
-              </div>
-              <div class="flash-label">FLASHING...</div>
-              <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="hero-right">
+      <div class="hero-card-wrap">
+        <div class="hero-img-card">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&h=400&fit=crop&auto=format" alt="Mobile Repair Lab" />
+          <div class="hero-overlay-badge">
+            <i class="fas fa-tools"></i>
+            <div>
+              <strong>Professional Lab</strong>
+              <small>All tools available</small>
             </div>
           </div>
         </div>
-      </div>
-      <div class="floating-badge badge-1"><i class="fas fa-check-circle"></i> Dead Boot Fixed!</div>
-      <div class="floating-badge badge-2"><i class="fas fa-shield-alt"></i> IMEI Restored</div>
-      <div class="floating-badge badge-3"><i class="fas fa-sync-alt"></i> ROM Updated</div>
-    </div>
-  </div>
-  <div class="hero-wave">
-    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg"><path fill="#f8fafc" d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z"/></svg>
-  </div>
-</section>
-
-<!-- ========== SERVICES ========== -->
-<section class="services section" id="services">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-tag">What We Do</span>
-      <h2>Our <span class="accent">Services</span></h2>
-      <p>Professional mobile repair and software services at your fingertips</p>
-    </div>
-    <div class="services-grid">
-
-      <div class="service-card" data-aos="fade-up">
-        <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=400&h=180&fit=crop&auto=format" alt="Mobile Flashing" class="service-img" />
-        <div class="service-card-body">
-        <div class="service-icon" style="--clr:#2563eb">
-          <i class="fas fa-bolt"></i>
+        <div class="hero-side-cards">
+          <div class="side-card"><i class="fas fa-bolt" style="color:#2563eb"></i><span>Flashing</span></div>
+          <div class="side-card"><i class="fas fa-fingerprint" style="color:#d97706"></i><span>IMEI Fix</span></div>
+          <div class="side-card"><i class="fas fa-heartbeat" style="color:#dc2626"></i><span>Dead Boot</span></div>
+          <div class="side-card"><i class="fas fa-laptop-code" style="color:#059669"></i><span>Remote</span></div>
         </div>
-        <h3>Mobile Flashing</h3>
-        <p>Official firmware flashing for all major brands – Samsung, Xiaomi, Oppo, Vivo, Tecno, Infinix and more. Remove viruses, fix bootloops and restore your phone.</p>
-        <ul class="service-features">
-          <li><i class="fas fa-check"></i> All Android brands supported</li>
-          <li><i class="fas fa-check"></i> Official firmware used</li>
-          <li><i class="fas fa-check"></i> Data-safe options available</li>
-        </ul>
-        <a href="https://wa.me/923356909090?text=I%20need%20Mobile%20Flashing%20service" target="_blank" class="service-btn">Get This Service <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <div class="service-card featured" data-aos="fade-up" data-aos-delay="100">
-        <div class="service-badge-top">Popular</div>
-        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=180&fit=crop&auto=format" alt="Software Update" class="service-img" />
-        <div class="service-card-body">
-        <div class="service-icon" style="--clr:#7c3aed">
-          <i class="fas fa-sync-alt"></i>
-        </div>
-        <h3>Software Update</h3>
-        <p>Keep your device running the latest Android version. We update firmware safely without data loss, improving performance and security.</p>
-        <ul class="service-features">
-          <li><i class="fas fa-check"></i> Latest Android versions</li>
-          <li><i class="fas fa-check"></i> Security patches applied</li>
-          <li><i class="fas fa-check"></i> Performance optimized</li>
-        </ul>
-        <a href="https://wa.me/923356909090?text=I%20need%20Software%20Update%20service" target="_blank" class="service-btn">Get This Service <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-        <img src="https://images.unsplash.com/photo-1546819038-f1f2e3bfc41f?w=400&h=180&fit=crop&auto=format" alt="Custom ROM" class="service-img" />
-        <div class="service-card-body">
-        <div class="service-icon" style="--clr:#059669">
-          <i class="fas fa-code-branch"></i>
-        </div>
-        <h3>Custom ROM</h3>
-        <p>Install LineageOS, Pixel Experience, MIUI, ColorOS and other custom ROMs. Get better performance, privacy and features on older or unsupported devices.</p>
-        <ul class="service-features">
-          <li><i class="fas fa-check"></i> LineageOS, PixelOS & more</li>
-          <li><i class="fas fa-check"></i> Root access available</li>
-          <li><i class="fas fa-check"></i> GApps configured</li>
-        </ul>
-        <a href="https://wa.me/923356909090?text=I%20need%20Custom%20ROM%20service" target="_blank" class="service-btn">Get This Service <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <div class="service-card" data-aos="fade-up" data-aos-delay="300">
-        <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=400&h=180&fit=crop&auto=format" alt="Dead Boot Repair" class="service-img" />
-        <div class="service-card-body">
-        <div class="service-icon" style="--clr:#dc2626">
-          <i class="fas fa-heartbeat"></i>
-        </div>
-        <h3>Dead Boot Repair</h3>
-        <p>Phone completely dead? No display, no response? We specialize in dead boot recovery using EDL, JTAG and ISP methods to bring your device back to life.</p>
-        <ul class="service-features">
-          <li><i class="fas fa-check"></i> EDL / JTAG / ISP methods</li>
-          <li><i class="fas fa-check"></i> Hardware-level repair</li>
-          <li><i class="fas fa-check"></i> Data recovery attempted</li>
-        </ul>
-        <a href="https://wa.me/923356909090?text=I%20need%20Dead%20Boot%20Repair%20service" target="_blank" class="service-btn">Get This Service <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <div class="service-card" data-aos="fade-up" data-aos-delay="400">
-        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=180&fit=crop&auto=format" alt="IMEI Repair" class="service-img" />
-        <div class="service-card-body">
-        <div class="service-icon" style="--clr:#d97706">
-          <i class="fas fa-fingerprint"></i>
-        </div>
-        <h3>IMEI Repair</h3>
-        <p>Restore your device's IMEI number legally. Fix "Invalid IMEI", network issues, and baseband unknown problems on Samsung, Xiaomi, Oppo, Vivo and more.</p>
-        <ul class="service-features">
-          <li><i class="fas fa-check"></i> Dual SIM IMEI supported</li>
-          <li><i class="fas fa-check"></i> Network issues resolved</li>
-          <li><i class="fas fa-check"></i> Baseband fix included</li>
-        </ul>
-        <a href="https://wa.me/923356909090?text=I%20need%20IMEI%20Repair%20service" target="_blank" class="service-btn">Get This Service <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <div class="service-card" data-aos="fade-up" data-aos-delay="500">
-        <img src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400&h=180&fit=crop&auto=format" alt="Remote Service" class="service-img" />
-        <div class="service-card-body">
-        <div class="service-icon" style="--clr:#0891b2">
-          <i class="fas fa-laptop-code"></i>
-        </div>
-        <h3>Remote Service</h3>
-        <p>Get your phone fixed without leaving home! We connect remotely via AnyDesk or TeamViewer and perform flashing, unlocking and software fixes on your PC.</p>
-        <ul class="service-features">
-          <li><i class="fas fa-check"></i> AnyDesk / TeamViewer</li>
-          <li><i class="fas fa-check"></i> Anywhere in Pakistan</li>
-          <li><i class="fas fa-check"></i> Fast 30-60 min sessions</li>
-        </ul>
-        <a href="https://wa.me/923356909090?text=I%20need%20Remote%20Service" target="_blank" class="service-btn">Get This Service <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <div class="service-card" data-aos="fade-up" data-aos-delay="600">
-        <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=400&h=180&fit=crop&auto=format" alt="CPID Service" class="service-img" />
-        <div class="service-card-body">
-        <div class="service-icon" style="--clr:#be185d">
-          <i class="fas fa-microchip"></i>
-        </div>
-        <h3>CPID Service</h3>
-        <p>Unlock Samsung devices using CPID (Customer Product ID) method. Remove FRP, Samsung account lock and network lock permanently without data loss.</p>
-        <ul class="service-features">
-          <li><i class="fas fa-check"></i> Samsung FRP bypass</li>
-          <li><i class="fas fa-check"></i> Network unlock</li>
-          <li><i class="fas fa-check"></i> Permanent solution</li>
-        </ul>
-        <a href="https://wa.me/923356909090?text=I%20need%20CPID%20Service" target="_blank" class="service-btn">Get This Service <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ========== BRANDS ========== -->
-<section class="brands section-sm">
-  <div class="container">
-    <p class="brands-label">We work with all major brands</p>
-    <div class="brands-scroll">
-      <div class="brands-track">
-        <span class="brand-item"><i class="fab fa-android"></i> Samsung</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Xiaomi</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Oppo</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Vivo</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Tecno</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Infinix</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Realme</span>
-        <span class="brand-item"><i class="fab fa-android"></i> OnePlus</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Nokia</span>
-        <span class="brand-item"><i class="fab fa-apple"></i> iPhone</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Samsung</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Xiaomi</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Oppo</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Vivo</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Tecno</span>
-        <span class="brand-item"><i class="fab fa-android"></i> Infinix</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== PRICING ========== -->
-<section class="pricing section" id="pricing">
+<!-- ===== BRAND SCROLL ===== -->
+<div class="brands-bar">
+  <div class="brands-track">
+    <span><i class="fab fa-android"></i> Samsung</span>
+    <span><i class="fab fa-android"></i> Xiaomi</span>
+    <span><i class="fab fa-android"></i> Oppo</span>
+    <span><i class="fab fa-android"></i> Vivo</span>
+    <span><i class="fab fa-android"></i> Tecno</span>
+    <span><i class="fab fa-android"></i> Infinix</span>
+    <span><i class="fab fa-android"></i> Realme</span>
+    <span><i class="fab fa-android"></i> OnePlus</span>
+    <span><i class="fab fa-apple"></i> iPhone</span>
+    <span><i class="fab fa-android"></i> Nokia</span>
+    <span><i class="fab fa-android"></i> Samsung</span>
+    <span><i class="fab fa-android"></i> Xiaomi</span>
+    <span><i class="fab fa-android"></i> Oppo</span>
+    <span><i class="fab fa-android"></i> Vivo</span>
+    <span><i class="fab fa-android"></i> Tecno</span>
+    <span><i class="fab fa-android"></i> Infinix</span>
+  </div>
+</div>
+
+<!-- ===== SERVICES ===== -->
+<section class="section" id="services">
   <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Affordable Rates</span>
-      <h2>Service <span class="accent">Pricing</span></h2>
-      <p>Transparent pricing with no hidden charges. Contact us for exact quotes.</p>
+    <div class="sec-head">
+      <p class="sec-tag">What We Offer</p>
+      <h2>Our <span>Services</span></h2>
+      <p class="sec-sub">Complete mobile software repair solutions for all major brands</p>
     </div>
-    <div class="pricing-grid">
+    <div class="srv-grid">
+
+      <div class="srv-card" data-aos>
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=400&h=200&fit=crop&auto=format" alt="Mobile Flashing"/></div>
+        <div class="srv-body">
+          <div class="srv-ico" style="--c:#2563eb"><i class="fas fa-bolt"></i></div>
+          <h3>Mobile Flashing</h3>
+          <p>Official firmware flashing for Samsung, Xiaomi, Oppo, Vivo, Tecno, Infinix and more. Fix bootloops, viruses and stuck phones.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> All Android brands</li>
+            <li><i class="fas fa-check"></i> Official firmware</li>
+            <li><i class="fas fa-check"></i> Data-safe options</li>
+          </ul>
+          <a href="https://wa.me/923356909090?text=Mobile%20Flashing%20service%20chahiye" target="_blank" class="srv-link">Get Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="srv-card" data-aos>
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=200&fit=crop&auto=format" alt="Software Update"/></div>
+        <div class="srv-body">
+          <div class="srv-ico" style="--c:#7c3aed"><i class="fas fa-sync-alt"></i></div>
+          <h3>Software Update</h3>
+          <p>Latest Android updates installed safely. Improve your phone performance, fix bugs and get latest security patches.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Latest Android versions</li>
+            <li><i class="fas fa-check"></i> Security patches</li>
+            <li><i class="fas fa-check"></i> Performance boost</li>
+          </ul>
+          <a href="https://wa.me/923356909090?text=Software%20Update%20chahiye" target="_blank" class="srv-link">Get Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="srv-card" data-aos>
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1546819038-f1f2e3bfc41f?w=400&h=200&fit=crop&auto=format" alt="Custom ROM"/></div>
+        <div class="srv-body">
+          <div class="srv-ico" style="--c:#059669"><i class="fas fa-code-branch"></i></div>
+          <h3>Custom ROM</h3>
+          <p>Install LineageOS, Pixel Experience, MIUI and other custom ROMs. Get better battery life, speed and features.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> LineageOS, PixelOS</li>
+            <li><i class="fas fa-check"></i> Root access</li>
+            <li><i class="fas fa-check"></i> GApps configured</li>
+          </ul>
+          <a href="https://wa.me/923356909090?text=Custom%20ROM%20chahiye" target="_blank" class="srv-link">Get Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="srv-card" data-aos>
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=400&h=200&fit=crop&auto=format" alt="Dead Boot Repair"/></div>
+        <div class="srv-body">
+          <div class="srv-ico" style="--c:#dc2626"><i class="fas fa-heartbeat"></i></div>
+          <h3>Dead Boot Repair</h3>
+          <p>Phone completely dead? No power, no display? We use EDL, JTAG and ISP methods to revive your device professionally.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> EDL / JTAG / ISP</li>
+            <li><i class="fas fa-check"></i> Data recovery</li>
+            <li><i class="fas fa-check"></i> All brands</li>
+          </ul>
+          <a href="https://wa.me/923356909090?text=Dead%20Boot%20repair%20chahiye" target="_blank" class="srv-link">Get Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="srv-card" data-aos>
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=200&fit=crop&auto=format" alt="IMEI Repair"/></div>
+        <div class="srv-body">
+          <div class="srv-ico" style="--c:#d97706"><i class="fas fa-fingerprint"></i></div>
+          <h3>IMEI Repair</h3>
+          <p>Restore invalid IMEI, fix network problems and baseband unknown errors on Samsung, Xiaomi, Oppo, Vivo and more.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Dual SIM supported</li>
+            <li><i class="fas fa-check"></i> Network fix</li>
+            <li><i class="fas fa-check"></i> Permanent solution</li>
+          </ul>
+          <a href="https://wa.me/923356909090?text=IMEI%20Repair%20chahiye" target="_blank" class="srv-link">Get Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="srv-card" data-aos>
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400&h=200&fit=crop&auto=format" alt="Remote Service"/></div>
+        <div class="srv-body">
+          <div class="srv-ico" style="--c:#0891b2"><i class="fas fa-laptop-code"></i></div>
+          <h3>Remote Service</h3>
+          <p>Fix your phone without leaving home! Connect via AnyDesk or TeamViewer for remote flashing, unlocking and repair.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> AnyDesk / TeamViewer</li>
+            <li><i class="fas fa-check"></i> Pakistan-wide</li>
+            <li><i class="fas fa-check"></i> 30–60 min sessions</li>
+          </ul>
+          <a href="https://wa.me/923356909090?text=Remote%20Service%20chahiye" target="_blank" class="srv-link">Get Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="srv-card" data-aos>
+        <div class="srv-img"><img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=400&h=200&fit=crop&auto=format" alt="CPID Service"/></div>
+        <div class="srv-body">
+          <div class="srv-ico" style="--c:#be185d"><i class="fas fa-microchip"></i></div>
+          <h3>CPID Service</h3>
+          <p>Unlock Samsung devices via CPID method. Remove FRP lock, Samsung account and network lock permanently.</p>
+          <ul>
+            <li><i class="fas fa-check"></i> Samsung FRP bypass</li>
+            <li><i class="fas fa-check"></i> Account unlock</li>
+            <li><i class="fas fa-check"></i> Permanent</li>
+          </ul>
+          <a href="https://wa.me/923356909090?text=CPID%20Service%20chahiye" target="_blank" class="srv-link">Get Service <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section class="section bg-grey" id="pricing">
+  <div class="container">
+    <div class="sec-head">
+      <p class="sec-tag">Transparent Rates</p>
+      <h2>Service <span>Pricing</span></h2>
+      <p class="sec-sub">Price depends on device model. Contact us for a free quote.</p>
+    </div>
+    <div class="price-grid">
 
       <div class="price-card">
-        <div class="price-header">
-          <i class="fas fa-bolt price-icon" style="color:#2563eb"></i>
+        <div class="price-top" style="--pc:#2563eb">
+          <i class="fas fa-bolt"></i>
           <h3>Mobile Flashing</h3>
         </div>
-        <div class="price-amount depend"><i class="fas fa-tag"></i> Depend on Model</div>
-        <ul class="price-features">
+        <div class="price-tag"><i class="fas fa-tag"></i> Depend on Model</div>
+        <ul class="price-list">
           <li><i class="fas fa-check-circle"></i> All brands</li>
           <li><i class="fas fa-check-circle"></i> Official firmware</li>
           <li><i class="fas fa-check-circle"></i> Bootloop fix</li>
           <li><i class="fas fa-check-circle"></i> Virus removal</li>
         </ul>
-        <a href="https://wa.me/923356909090?text=Flash%20karana%20hai%20price%20batain" target="_blank" class="btn btn-outline btn-block">Get Quote</a>
+        <a href="https://wa.me/923356909090?text=Flash%20karana%20hai%20quote%20chahiye" target="_blank" class="btn-quote">Get Free Quote</a>
       </div>
 
-      <div class="price-card featured">
-        <div class="price-popular">Most Popular</div>
-        <div class="price-header">
-          <i class="fas fa-laptop-code price-icon" style="color:#fff"></i>
+      <div class="price-card highlight">
+        <div class="pop-label">Most Popular</div>
+        <div class="price-top" style="--pc:#fff">
+          <i class="fas fa-laptop-code"></i>
           <h3>Remote Service</h3>
         </div>
-        <div class="price-amount depend"><i class="fas fa-tag"></i> Depend on Model</div>
-        <ul class="price-features">
+        <div class="price-tag light"><i class="fas fa-tag"></i> Depend on Model</div>
+        <ul class="price-list">
           <li><i class="fas fa-check-circle"></i> From your home</li>
           <li><i class="fas fa-check-circle"></i> Pakistan-wide</li>
           <li><i class="fas fa-check-circle"></i> Fast sessions</li>
-          <li><i class="fas fa-check-circle"></i> All services included</li>
+          <li><i class="fas fa-check-circle"></i> All services</li>
         </ul>
-        <a href="https://wa.me/923356909090?text=Remote%20service%20chahiye" target="_blank" class="btn btn-white btn-block">Get Quote</a>
+        <a href="https://wa.me/923356909090?text=Remote%20service%20quote%20chahiye" target="_blank" class="btn-quote-light">Get Free Quote</a>
       </div>
 
       <div class="price-card">
-        <div class="price-header">
-          <i class="fas fa-fingerprint price-icon" style="color:#d97706"></i>
+        <div class="price-top" style="--pc:#d97706">
+          <i class="fas fa-fingerprint"></i>
           <h3>IMEI Repair</h3>
         </div>
-        <div class="price-amount depend"><i class="fas fa-tag"></i> Depend on Model</div>
-        <ul class="price-features">
+        <div class="price-tag"><i class="fas fa-tag"></i> Depend on Model</div>
+        <ul class="price-list">
           <li><i class="fas fa-check-circle"></i> Dual SIM support</li>
           <li><i class="fas fa-check-circle"></i> Network fix</li>
           <li><i class="fas fa-check-circle"></i> Permanent fix</li>
           <li><i class="fas fa-check-circle"></i> All brands</li>
         </ul>
-        <a href="https://wa.me/923356909090?text=IMEI%20repair%20chahiye" target="_blank" class="btn btn-outline btn-block">Get Quote</a>
+        <a href="https://wa.me/923356909090?text=IMEI%20repair%20quote%20chahiye" target="_blank" class="btn-quote">Get Free Quote</a>
       </div>
 
       <div class="price-card">
-        <div class="price-header">
-          <i class="fas fa-heartbeat price-icon" style="color:#dc2626"></i>
+        <div class="price-top" style="--pc:#dc2626">
+          <i class="fas fa-heartbeat"></i>
           <h3>Dead Boot Repair</h3>
         </div>
-        <div class="price-amount depend"><i class="fas fa-tag"></i> Depend on Model</div>
-        <ul class="price-features">
+        <div class="price-tag"><i class="fas fa-tag"></i> Depend on Model</div>
+        <ul class="price-list">
           <li><i class="fas fa-check-circle"></i> EDL / JTAG / ISP</li>
           <li><i class="fas fa-check-circle"></i> Data recovery</li>
           <li><i class="fas fa-check-circle"></i> Chip-level repair</li>
           <li><i class="fas fa-check-circle"></i> All brands</li>
         </ul>
-        <a href="https://wa.me/923356909090?text=Dead%20boot%20phone%20hai" target="_blank" class="btn btn-outline btn-block">Get Quote</a>
+        <a href="https://wa.me/923356909090?text=Dead%20boot%20quote%20chahiye" target="_blank" class="btn-quote">Get Free Quote</a>
       </div>
 
       <div class="price-card">
-        <div class="price-header">
-          <i class="fas fa-microchip price-icon" style="color:#be185d"></i>
+        <div class="price-top" style="--pc:#be185d">
+          <i class="fas fa-microchip"></i>
           <h3>CPID Service</h3>
         </div>
-        <div class="price-amount depend"><i class="fas fa-tag"></i> Depend on Model</div>
-        <ul class="price-features">
+        <div class="price-tag"><i class="fas fa-tag"></i> Depend on Model</div>
+        <ul class="price-list">
           <li><i class="fas fa-check-circle"></i> Samsung FRP</li>
           <li><i class="fas fa-check-circle"></i> Account unlock</li>
           <li><i class="fas fa-check-circle"></i> Network unlock</li>
           <li><i class="fas fa-check-circle"></i> Permanent</li>
         </ul>
-        <a href="https://wa.me/923356909090?text=CPID%20service%20chahiye" target="_blank" class="btn btn-outline btn-block">Get Quote</a>
+        <a href="https://wa.me/923356909090?text=CPID%20quote%20chahiye" target="_blank" class="btn-quote">Get Free Quote</a>
       </div>
 
       <div class="price-card">
-        <div class="price-header">
-          <i class="fas fa-code-branch price-icon" style="color:#059669"></i>
+        <div class="price-top" style="--pc:#059669">
+          <i class="fas fa-code-branch"></i>
           <h3>Custom ROM</h3>
         </div>
-        <div class="price-amount depend"><i class="fas fa-tag"></i> Depend on Model</div>
-        <ul class="price-features">
+        <div class="price-tag"><i class="fas fa-tag"></i> Depend on Model</div>
+        <ul class="price-list">
           <li><i class="fas fa-check-circle"></i> LineageOS, PixelOS</li>
           <li><i class="fas fa-check-circle"></i> Root access</li>
           <li><i class="fas fa-check-circle"></i> GApps setup</li>
           <li><i class="fas fa-check-circle"></i> Device optimized</li>
         </ul>
-        <a href="https://wa.me/923356909090?text=Custom%20ROM%20chahiye" target="_blank" class="btn btn-outline btn-block">Get Quote</a>
+        <a href="https://wa.me/923356909090?text=Custom%20ROM%20quote%20chahiye" target="_blank" class="btn-quote">Get Free Quote</a>
       </div>
 
     </div>
-    <p class="pricing-note"><i class="fas fa-info-circle"></i> Price depends on device model & service type. Contact us on WhatsApp for a free quote!</p>
   </div>
 </section>
 
-<!-- ========== WHY US ========== -->
-<section class="why-us section" id="about">
-  <div class="container">
-    <div class="why-grid">
-      <div class="why-text">
-        <span class="section-tag">Why Choose Us</span>
-        <h2>About <span class="accent">SoftZone19</span></h2>
-        <p>We are a dedicated team of mobile technicians with years of experience in software-level repairs. Based in Pakistan, we serve customers nationwide through both in-person and remote sessions.</p>
-        <p>Our lab is equipped with professional flashing tools — Miracle Box, Octoplus, UFi Box, Easy JTAG and more — ensuring the highest success rate in the industry.</p>
-        <div class="why-features">
-          <div class="why-feature">
-            <div class="why-icon"><i class="fas fa-tools"></i></div>
-            <div>
-              <h4>Professional Tools</h4>
-              <p>Miracle Box, UFi, Easy JTAG, Octoplus & more</p>
-            </div>
-          </div>
-          <div class="why-feature">
-            <div class="why-icon"><i class="fas fa-clock"></i></div>
-            <div>
-              <h4>Fast Turnaround</h4>
-              <p>Most jobs completed same day or in 1-2 hours</p>
-            </div>
-          </div>
-          <div class="why-feature">
-            <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
-            <div>
-              <h4>Safe & Secure</h4>
-              <p>Your data and device handled with care</p>
-            </div>
-          </div>
-          <div class="why-feature">
-            <div class="why-icon"><i class="fas fa-headset"></i></div>
-            <div>
-              <h4>24/7 Support</h4>
-              <p>WhatsApp support always available</p>
-            </div>
-          </div>
-        </div>
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container about-wrap">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=500&fit=crop&auto=format" alt="SoftZone19 Lab" />
+      <div class="about-exp-box">
+        <span class="exp-num">7+</span>
+        <span class="exp-label">Years of Experience</span>
       </div>
-      <div class="why-visual">
-        <div class="stats-box">
-          <div class="big-stat">
-            <span class="big-num">5000+</span>
-            <span class="big-label">Devices Successfully Repaired</span>
-          </div>
-          <div class="stats-row">
-            <div class="mini-stat"><span>200+</span><small>5-Star Reviews</small></div>
-            <div class="mini-stat"><span>7+</span><small>Years Experience</small></div>
-            <div class="mini-stat"><span>All</span><small>Brands Covered</small></div>
-          </div>
-          <div class="tools-list">
-            <span class="tool-tag"><i class="fas fa-box"></i> Miracle Box</span>
-            <span class="tool-tag"><i class="fas fa-box"></i> UFi Box</span>
-            <span class="tool-tag"><i class="fas fa-box"></i> Easy JTAG</span>
-            <span class="tool-tag"><i class="fas fa-box"></i> Octoplus</span>
-            <span class="tool-tag"><i class="fas fa-box"></i> NCK Pro</span>
-            <span class="tool-tag"><i class="fas fa-box"></i> CM2 Dongle</span>
-          </div>
-        </div>
+    </div>
+    <div class="about-text">
+      <p class="sec-tag">About Us</p>
+      <h2>About <span>SoftZone19</span></h2>
+      <p>We are a team of professional mobile technicians based in Pakistan, serving customers nationwide through in-person visits and remote sessions. Our lab is equipped with the latest flashing tools to ensure the highest success rate.</p>
+      <div class="about-features">
+        <div class="af-item"><div class="af-icon"><i class="fas fa-tools"></i></div><div><h4>Pro Tools</h4><p>Miracle Box, UFi, Easy JTAG, Octoplus, NCK Pro</p></div></div>
+        <div class="af-item"><div class="af-icon"><i class="fas fa-bolt"></i></div><div><h4>Fast Service</h4><p>Most jobs done same day or in 1-2 hours</p></div></div>
+        <div class="af-item"><div class="af-icon"><i class="fas fa-shield-alt"></i></div><div><h4>100% Safe</h4><p>Your data and device handled with full care</p></div></div>
+        <div class="af-item"><div class="af-icon"><i class="fas fa-headset"></i></div><div><h4>24/7 Support</h4><p>Always available on WhatsApp for queries</p></div></div>
+      </div>
+      <div class="about-stats">
+        <div class="as-item"><span>5000+</span><small>Devices Fixed</small></div>
+        <div class="as-item"><span>200+</span><small>5-Star Reviews</small></div>
+        <div class="as-item"><span>All</span><small>Brands Covered</small></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== BLOG ========== -->
-<section class="blog section" id="blog">
+<!-- ===== BLOG ===== -->
+<section class="section bg-grey" id="blog">
   <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Tips & Guides</span>
-      <h2>Latest <span class="accent">Blog Posts</span></h2>
-      <p>Helpful tips, tutorials and guides for mobile repair</p>
+    <div class="sec-head">
+      <p class="sec-tag">Tips & Guides</p>
+      <h2>Latest <span>Blog Posts</span></h2>
+      <p class="sec-sub">Helpful guides and tips about mobile repair</p>
     </div>
     <div class="blog-grid">
 
       <article class="blog-card">
-        <div class="blog-img">
-          <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=500&h=200&fit=crop&auto=format" alt="Mobile Flashing Guide" />
-        </div>
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=500&h=240&fit=crop&auto=format" alt="Mobile Flashing Guide"/></div>
         <div class="blog-body">
-          <span class="blog-tag">Flashing</span>
+          <span class="blog-cat">Flashing</span>
           <h3>What is Mobile Flashing and When Do You Need It?</h3>
-          <p>Mobile flashing means installing or reinstalling the firmware on your phone. It is needed when your phone has bootloop, virus, or is completely stuck...</p>
-          <a href="https://wa.me/923356909090?text=Blog%20post%20par%20question%20hai" target="_blank" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          <p>Mobile flashing means installing firmware on your phone. It is needed when your device has bootloop, virus, or is stuck on logo...</p>
+          <a href="https://wa.me/923356909090?text=Blog%20post%20par%20question%20hai" target="_blank" class="blog-more">Read More <i class="fas fa-arrow-right"></i></a>
         </div>
       </article>
 
       <article class="blog-card">
-        <div class="blog-img">
-          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&h=200&fit=crop&auto=format" alt="IMEI Repair Guide" />
-        </div>
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&h=240&fit=crop&auto=format" alt="IMEI Repair Guide"/></div>
         <div class="blog-body">
-          <span class="blog-tag">IMEI</span>
+          <span class="blog-cat">IMEI</span>
           <h3>How to Fix "Invalid IMEI" on Your Android Phone</h3>
-          <p>An invalid IMEI causes network issues and no SIM detection. Here's how our experts fix IMEI problems permanently on Samsung, Xiaomi, Oppo & more...</p>
-          <a href="https://wa.me/923356909090?text=IMEI%20issue%20hai%20help%20chahiye" target="_blank" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          <p>An invalid IMEI causes network problems and no SIM detection. Our experts fix IMEI on Samsung, Xiaomi, Oppo & more permanently...</p>
+          <a href="https://wa.me/923356909090?text=IMEI%20issue%20help%20chahiye" target="_blank" class="blog-more">Read More <i class="fas fa-arrow-right"></i></a>
         </div>
       </article>
 
       <article class="blog-card">
-        <div class="blog-img">
-          <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=500&h=200&fit=crop&auto=format" alt="Dead Boot Repair Guide" />
-        </div>
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=500&h=240&fit=crop&auto=format" alt="Dead Boot Repair Guide"/></div>
         <div class="blog-body">
-          <span class="blog-tag">Dead Boot</span>
+          <span class="blog-cat">Dead Boot</span>
           <h3>Dead Boot vs Soft Brick: What's the Difference?</h3>
-          <p>Many people confuse soft brick with dead boot. A soft brick can be fixed through recovery mode, but dead boot needs professional EDL or JTAG repair...</p>
-          <a href="https://wa.me/923356909090?text=Dead%20boot%20phone%20hai%20help%20chahiye" target="_blank" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          <p>Many people confuse soft brick with dead boot. A soft brick can be fixed through recovery but dead boot needs EDL or JTAG repair...</p>
+          <a href="https://wa.me/923356909090?text=Dead%20boot%20phone%20help%20chahiye" target="_blank" class="blog-more">Read More <i class="fas fa-arrow-right"></i></a>
         </div>
       </article>
 
@@ -469,80 +405,32 @@
   </div>
 </section>
 
-<!-- ========== CONTACT ========== -->
-<section class="contact section" id="contact">
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
   <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Get In Touch</span>
-      <h2>Contact <span class="accent">Us</span></h2>
-      <p>Reach out to us anytime — we're always here to help!</p>
+    <div class="sec-head">
+      <p class="sec-tag">Get In Touch</p>
+      <h2>Contact <span>Us</span></h2>
+      <p class="sec-sub">We're always ready to help — reach out anytime!</p>
     </div>
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="contact-card">
-          <div class="contact-icon" style="background:#25d36622">
-            <i class="fab fa-whatsapp" style="color:#25d366"></i>
-          </div>
-          <div>
-            <h4>WhatsApp</h4>
-            <a href="https://wa.me/923356909090" target="_blank">+92 335 6909090</a>
-          </div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon" style="background:#2563eb22">
-            <i class="fas fa-phone" style="color:#2563eb"></i>
-          </div>
-          <div>
-            <h4>Call Us</h4>
-            <a href="tel:+923356909090">+92 335 6909090</a>
-          </div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon" style="background:#ea580c22">
-            <i class="fas fa-envelope" style="color:#ea580c"></i>
-          </div>
-          <div>
-            <h4>Email</h4>
-            <a href="mailto:info@softzone19.com">info@softzone19.com</a>
-          </div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon" style="background:#7c3aed22">
-            <i class="fas fa-clock" style="color:#7c3aed"></i>
-          </div>
-          <div>
-            <h4>Working Hours</h4>
-            <p>Mon–Sat: 9 AM – 10 PM<br/>Remote: 24/7 Available</p>
-          </div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon" style="background:#059669 22">
-            <i class="fas fa-map-marker-alt" style="color:#059669"></i>
-          </div>
-          <div>
-            <h4>Location</h4>
-            <p>Pakistan (Remote services available nationwide)</p>
-          </div>
-        </div>
-        <a href="https://wa.me/923356909090?text=Hello%20SoftZone19,%20I%20need%20help%20with%20my%20phone" target="_blank" class="btn btn-whatsapp btn-lg btn-block wa-cta">
-          <i class="fab fa-whatsapp"></i> Chat Now on WhatsApp
-        </a>
+    <div class="contact-wrap">
+      <div class="contact-left">
+        <div class="cinfo-card"><div class="ci-ico" style="background:#dcfce7"><i class="fab fa-whatsapp" style="color:#16a34a"></i></div><div><h4>WhatsApp</h4><a href="https://wa.me/923356909090" target="_blank">+92 335 6909090</a></div></div>
+        <div class="cinfo-card"><div class="ci-ico" style="background:#dbeafe"><i class="fas fa-phone" style="color:#2563eb"></i></div><div><h4>Call Us</h4><a href="tel:+923356909090">+92 335 6909090</a></div></div>
+        <div class="cinfo-card"><div class="ci-ico" style="background:#ffedd5"><i class="fas fa-envelope" style="color:#ea580c"></i></div><div><h4>Email</h4><a href="mailto:info@softzone19.com">info@softzone19.com</a></div></div>
+        <div class="cinfo-card"><div class="ci-ico" style="background:#ede9fe"><i class="fas fa-clock" style="color:#7c3aed"></i></div><div><h4>Hours</h4><p>Mon–Sat: 9AM–10PM<br/>Remote: 24/7</p></div></div>
+        <div class="cinfo-card"><div class="ci-ico" style="background:#dcfce7"><i class="fas fa-map-marker-alt" style="color:#16a34a"></i></div><div><h4>Location</h4><p>Pakistan (Nationwide via Remote)</p></div></div>
+        <a href="https://wa.me/923356909090?text=Hello%20SoftZone19!" target="_blank" class="wa-big-btn"><i class="fab fa-whatsapp"></i> Chat on WhatsApp Now</a>
       </div>
-
       <form class="contact-form" id="contactForm">
         <h3>Send a Message</h3>
-        <div class="form-group">
-          <label>Your Name</label>
-          <input type="text" placeholder="Enter your name" required />
+        <div class="form-row">
+          <div class="fg"><label>Your Name</label><input type="text" placeholder="Enter your name" required /></div>
+          <div class="fg"><label>WhatsApp / Phone</label><input type="tel" placeholder="+92 XXX XXXXXXX" required /></div>
         </div>
-        <div class="form-group">
-          <label>Phone / WhatsApp</label>
-          <input type="tel" placeholder="+92 XXX XXXXXXX" required />
-        </div>
-        <div class="form-group">
-          <label>Select Service</label>
+        <div class="fg"><label>Select Service</label>
           <select>
-            <option value="">-- Select a Service --</option>
+            <option value="">-- Select Service --</option>
             <option>Mobile Flashing</option>
             <option>Software Update</option>
             <option>Custom ROM</option>
@@ -553,35 +441,27 @@
             <option>Other</option>
           </select>
         </div>
-        <div class="form-group">
-          <label>Device Model</label>
-          <input type="text" placeholder="e.g. Samsung A32, Xiaomi Redmi 9" />
-        </div>
-        <div class="form-group">
-          <label>Message / Problem</label>
-          <textarea rows="4" placeholder="Describe your issue..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-block">
-          <i class="fab fa-whatsapp"></i> Send via WhatsApp
-        </button>
+        <div class="fg"><label>Device Model</label><input type="text" placeholder="e.g. Samsung A32, Xiaomi Redmi 9" /></div>
+        <div class="fg"><label>Describe Your Problem</label><textarea rows="4" placeholder="Tell us about your issue..."></textarea></div>
+        <button type="submit" class="btn-submit"><i class="fab fa-whatsapp"></i> Send via WhatsApp</button>
       </form>
     </div>
   </div>
 </section>
 
-<!-- ========== FOOTER ========== -->
+<!-- ===== FOOTER ===== -->
 <footer class="footer">
-  <div class="container footer-grid">
+  <div class="container footer-wrap">
     <div class="footer-brand">
-      <a href="#home" class="logo logo-white">
-        <span class="logo-icon"><i class="fas fa-mobile-alt"></i></span>
-        <span>Soft<span class="accent">Zone19</span></span>
+      <a href="#home" class="logo logo-w">
+        <div class="logo-box"><i class="fas fa-mobile-alt"></i></div>
+        <span>Soft<strong>Zone19</strong></span>
       </a>
-      <p>Pakistan's trusted mobile flashing & software repair lab. Professional solutions, affordable prices, guaranteed results.</p>
+      <p>Pakistan's trusted mobile flashing & software repair lab. Professional, affordable, guaranteed results.</p>
       <div class="footer-socials">
-        <a href="https://wa.me/923356909090" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://wa.me/923356909090" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
       </div>
     </div>
     <div class="footer-col">
@@ -607,32 +487,30 @@
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Contact</h4>
-      <ul class="footer-contact">
-        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/923356909090">+92 335 6909090</a></li>
-        <li><i class="fas fa-envelope"></i> <a href="mailto:info@softzone19.com">info@softzone19.com</a></li>
-        <li><i class="fas fa-map-marker-alt"></i> Pakistan (Nationwide)</li>
-        <li><i class="fas fa-clock"></i> Mon–Sat: 9AM – 10PM</li>
+      <h4>Contact Info</h4>
+      <ul class="fc-list">
+        <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/923356909090">+92 335 6909090</a></li>
+        <li><i class="fas fa-envelope"></i><a href="mailto:info@softzone19.com">info@softzone19.com</a></li>
+        <li><i class="fas fa-map-marker-alt"></i>Pakistan (Nationwide)</li>
+        <li><i class="fas fa-clock"></i>Mon–Sat: 9AM – 10PM</li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="container">
-      <p>&copy; 2024 SoftZone19. All rights reserved. | Designed with <i class="fas fa-heart" style="color:#ef4444"></i> in Pakistan</p>
+      <p>&copy; 2024 SoftZone19. All rights reserved. | Made with <i class="fas fa-heart" style="color:#ef4444"></i> in Pakistan</p>
     </div>
   </div>
 </footer>
 
-<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/923356909090?text=Hello%20SoftZone19!" target="_blank" class="wa-float" aria-label="WhatsApp">
+<!-- WhatsApp Float -->
+<a href="https://wa.me/923356909090?text=Hello%20SoftZone19!" target="_blank" class="wa-float">
   <i class="fab fa-whatsapp"></i>
   <span class="wa-pulse"></span>
 </a>
 
-<!-- Scroll to Top -->
-<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
-  <i class="fas fa-chevron-up"></i>
-</button>
+<!-- Scroll Top -->
+<button class="scroll-top" id="scrollTop"><i class="fas fa-chevron-up"></i></button>
 
 <script src="script.js"></script>
 </body>
